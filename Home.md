@@ -6,5 +6,6 @@ Since I created the in order to understand and play along with a create-react-ap
 ## Table of Contents
 1. [NPX](https://github.com/bijoy26/say-my-name/wiki/NPX)
 2. [Build Toolchain](https://github.com/bijoy26/say-my-name/wiki/Toolchain)
-3. [Create-react-app](https://github.com/bijoy26/say-my-name/wiki/Create-React-App)4. [startup-name-generator](https://github.com/bijoy26/say-my-name/wiki/Startup-Name-Generator)
+3. [Create-react-app](https://github.com/bijoy26/say-my-name/wiki/Create-React-App)
+4. [startup-name-generator](https://github.com/bijoy26/say-my-name/wiki/Startup-Name-Generator)
 5. About SayMyName
